@@ -1,0 +1,29 @@
+# Configuration et documents internes
+/.dsh/
+/07-Agents-IA/
+/scratch/
+/AGENTS.md
+/06-Examen-DWWM/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependances
+node_modules/
+vendor/
+
+# Fichiers temporaires
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+
+# Archives et suivi interne
+/01-Pilotage/Archives/
+/01-Pilotage/Journal-de-bord.md
+/01-Pilotage/Journal-des-decisions.md
+/01-Pilotage/SUIVI_PROJET.md

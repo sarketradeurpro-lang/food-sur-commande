@@ -1,0 +1,146 @@
+gantt
+    title Food sur commande - Planning jury
+    dateFormat YYYY-MM-DD
+    axisFormat %d/%m
+    todayMarker off
+    excludes 2026-12-25
+
+    section 1. Validation
+    Corrections METIER-02 - Chef de projet :p01, 2026-11-29, 1d
+    Audit METIER-02 DeepSeek - Architecture/BD :p02, 2026-11-30, 1d
+    Validation METIER-02 - Pilotage/Validation :p03, 2026-12-01, 1d
+    Validation zoning V2 - Chef de projet :p04, 2026-11-29, 1d
+    Cadrage adaptations V2 - UI/Front statique :p05, 2026-11-30, 1d
+
+    section 2. Conception
+    Inventaire 42 ecrans - Chef de projet :p06, 2026-11-30, 1d
+
+    section 3. Design System et maquettes
+    Design System - fondations - UI/Front statique :p07a, 2026-12-01, 1d
+    Design System - composants - UI/Front statique :p07b, 2026-12-02, 1d
+    Verification polices/inventaire - Direction artistique :p08, 2026-12-03, 1d
+    42 ecrans responsive - UI/Front statique :p09, 2026-12-02, 2d
+
+    section 4. Prototype et UX
+    Prototype et accessibilite - UI/Front statique :p10, 2026-12-04, 1d
+    Validation maquettes - Pilotage/Validation :p11, 2026-12-04, 0d
+
+    section 5. Choix et environnement
+    Choix technologies - Back-end :p12, 2026-12-05, 2d
+    Installation locale/Git - Back-end :p13, 2026-12-07, 1d
+
+    section 6. Donnees et architecture
+    Modelisation donnees - Architecture/BD :p14, 2026-12-05, 2d
+    Validation modele donnees - Pilotage/Validation :p15, 2026-12-06, 0d
+    Architecture/contrats - Architecture/BD :p16, 2026-12-08, 1d
+    Environnement/securite base - Architecture/BD :p17, 2026-12-09, 1d
+
+    section 7. Developpement
+    Front-end statique - structure - UI/Front statique :ab1, 2026-12-09, 1d
+    Front-end statique - composants - UI/Front statique :ab2, 2026-12-10, 1d
+    Front-end dynamique - Front dynamique/Tests :ac, 2026-12-10, 2d
+    Creation/alimentation BD - Architecture/BD :ad, 2026-12-09, 1d
+    Back-end - Back-end :ae, 2026-12-10, 3d
+    Authentification/comptes - Back-end :p18, 2026-12-13, 2d
+    Catalogue/disponibilites - UI/Front statique :p19, 2026-12-11, 2d
+    Panier/capacite - Front dynamique/Tests :p20, 2026-12-12, 2d
+    Creneaux/reservations - Front dynamique/Tests :p21, 2026-12-14, 2d
+    Paiement - Front dynamique/Tests :p22, 2026-12-16, 2d
+    Statuts/KDS - Architecture/BD :p23, 2026-12-10, 2d
+    Retrait - Back-end :p24, 2026-12-15, 1d
+    Annulations - Back-end :p25a, 2026-12-16, 1d
+    Remboursements - Architecture/BD :p25b, 2026-12-12, 2d
+    Anti-gaspillage - Architecture/BD :p25c, 2026-12-14, 1d
+    Tableau de bord admin - UI/Front statique :p26a, 2026-12-13, 2d
+    Gestion employes/clients - UI/Front statique :p26b, 2026-12-15, 2d
+    Horaires et fermetures - Architecture/BD :p26c, 2026-12-15, 1d
+    Notifications - Back-end :p27, 2026-12-17, 1d
+
+    section 8. Integration
+    Integration FE/BE - Back-end :p27b, 2026-12-18, 1d
+
+    section 9. Tests et audits
+    Audit maquettes - Front dynamique/Tests :p44, 2026-12-05, 1d
+    Audit modele donnees - UI/Front statique :p45, 2026-12-07, 1d
+    Tests unitaires/integration - Front dynamique/Tests :p28, 2026-12-19, 2d
+    Tests concurrence - Architecture/BD :p29, 2026-12-19, 2d
+    Tests securite - Back-end :p30, 2026-12-21, 1d
+    Tests accessibilite - UI/Front statique :p31, 2026-12-21, 1d
+    Audit securite - UI/Front statique :p46, 2026-12-22, 1d
+
+    section 10. Correction et deploiement
+    Correction/retest - Back-end :p32, 2026-12-22, 1d
+    Procedure deploiement - Back-end :p33, 2026-12-23, 1d
+    Deploiement env test - Back-end :p34, 2026-12-24, 1d
+    Sauvegarde/restauration/smoke - Back-end :p35, 2026-12-26, 1d
+    Audit deploiement - Architecture/BD :p47, 2026-12-26, 1d
+
+    section 11. Documentation
+    Documentation technique/dictionnaire - Front dynamique/Tests :p36, 2026-12-07, 2d
+    Journal/decisions/rapports - Front dynamique/Tests :p37, 2026-11-30, 27d
+    Guide utilisateur/admin - Architecture/BD :p38, 2026-12-17, 2d
+    Apprentissage quotidien/jury - Chef de projet :p43, 2026-11-30, 27d
+
+    section 12. Dossier et oral
+    Dossier progressif - Front dynamique/Tests :p39, 2026-12-23, 2d
+    Support presentation - Chef de projet :p40, 2026-12-26, 2d
+    Repetition oral - Chef de projet :p41, 2026-12-28, 1d
+    Revue finale - Pilotage/Validation :p42, 2026-12-28, 0d
+
+    %% Dependances (source Planning-source.json) :
+    %% p02 after p01
+    %% p03 after p02
+    %% p05 after p04
+    %% p06 after p04
+    %% p07a after p06
+    %% p07b after p07a
+    %% p08 after p07b
+    %% p09 after p07a
+    %% p10 after p09
+    %% p11 after p10
+    %% p12 after p11
+    %% p13 after p12
+    %% p14 after p11
+    %% p15 after p14
+    %% p16 after p15, p13
+    %% p17 after p16
+    %% p44 after p10
+    %% p45 after p14
+    %% ab1 after p16
+    %% ab2 after ab1
+    %% ac after ab1
+    %% ad after p15, p16
+    %% ae after ad, p16
+    %% p18 after p17
+    %% p19 after p17
+    %% p20 after p17
+    %% p21 after p17
+    %% p22 after p17
+    %% p23 after p17
+    %% p24 after p17
+    %% p25a after p17
+    %% p25b after p17
+    %% p25c after p17
+    %% p26a after p17
+    %% p26b after p17
+    %% p26c after p17
+    %% p27 after p17
+    %% p27b after p24, p25a, p25b, p25c, p26a, p26b, p26c, p27, ab2, ac, ae
+    %% p28 after p18, p19, p20, p21, p22, p23, p24, p25a, p25b, p25c, p26a, p26b, p26c, p27, ab2, ac, ae, p27b
+    %% p29 after p22, p27b
+    %% p30 after p28
+    %% p31 after p10, p28
+    %% p46 after p30
+    %% p32 after p29, p30, p31
+    %% p33 after p32
+    %% p34 after p33
+    %% p35 after p34
+    %% p47 after p34
+    %% p36 after p15
+    %% p37 after p01
+    %% p38 after p23, p25c, p26b
+    %% p43 after p01
+    %% p39 after p32, p38
+    %% p40 after p39
+    %% p41 after p40
+    %% p42 after p39, p40, p41

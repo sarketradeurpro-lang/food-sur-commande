@@ -1,0 +1,802 @@
+{
+  "project": "Food sur commande",
+  "mission": "PLANNING-02",
+  "start": "2026-11-29",
+  "end": "2026-12-28",
+  "calendar": {
+    "days": 7,
+    "holiday": "2026-12-25"
+  },
+  "tasks": [
+    {
+      "id": "p01",
+      "phase": 1,
+      "label": "Corrections METIER-02",
+      "start": "2026-11-29",
+      "duration": 1,
+      "deps": [],
+      "agent": "Chef",
+      "rules": []
+    },
+    {
+      "id": "p02",
+      "phase": 1,
+      "label": "Audit METIER-02 DeepSeek",
+      "start": "2026-11-30",
+      "duration": 1,
+      "deps": [
+        "p01"
+      ],
+      "agent": "DeepSeek",
+      "rules": []
+    },
+    {
+      "id": "p03",
+      "phase": 1,
+      "label": "Validation METIER-02",
+      "start": "2026-12-01",
+      "duration": 1,
+      "deps": [
+        "p02"
+      ],
+      "agent": "ChatGPT",
+      "rules": []
+    },
+    {
+      "id": "p04",
+      "phase": 1,
+      "label": "Validation zoning V2",
+      "start": "2026-11-29",
+      "duration": 1,
+      "deps": [],
+      "agent": "Chef",
+      "rules": []
+    },
+    {
+      "id": "p05",
+      "phase": 1,
+      "label": "Cadrage adaptations V2",
+      "start": "2026-11-30",
+      "duration": 1,
+      "deps": [
+        "p04"
+      ],
+      "agent": "AGY",
+      "rules": []
+    },
+    {
+      "id": "p06",
+      "phase": 2,
+      "label": "Inventaire 42 ecrans",
+      "start": "2026-11-30",
+      "duration": 1,
+      "deps": [
+        "p04"
+      ],
+      "agent": "Chef",
+      "rules": []
+    },
+    {
+      "id": "p07a",
+      "phase": 3,
+      "label": "Design System - fondations",
+      "start": "2026-12-01",
+      "duration": 1,
+      "deps": [
+        "p06"
+      ],
+      "agent": "AGY",
+      "rules": []
+    },
+    {
+      "id": "p07b",
+      "phase": 3,
+      "label": "Design System - composants",
+      "start": "2026-12-02",
+      "duration": 1,
+      "deps": [
+        "p07a"
+      ],
+      "agent": "AGY",
+      "rules": []
+    },
+    {
+      "id": "p08",
+      "phase": 3,
+      "label": "Verification polices/inventaire",
+      "start": "2026-12-03",
+      "duration": 1,
+      "deps": [
+        "p07b"
+      ],
+      "agent": "HY4",
+      "rules": []
+    },
+    {
+      "id": "p09",
+      "phase": 3,
+      "label": "42 ecrans responsive",
+      "start": "2026-12-02",
+      "duration": 2,
+      "deps": [
+        "p07a"
+      ],
+      "agent": "AGY",
+      "rules": []
+    },
+    {
+      "id": "p10",
+      "phase": 4,
+      "label": "Prototype et accessibilite",
+      "start": "2026-12-04",
+      "duration": 1,
+      "deps": [
+        "p09"
+      ],
+      "agent": "AGY",
+      "rules": []
+    },
+    {
+      "id": "p11",
+      "phase": 4,
+      "label": "Validation maquettes",
+      "start": "2026-12-04",
+      "duration": 0,
+      "deps": [
+        "p10"
+      ],
+      "agent": "ChatGPT",
+      "rules": []
+    },
+    {
+      "id": "p12",
+      "phase": 5,
+      "label": "Choix technologies",
+      "start": "2026-12-05",
+      "duration": 2,
+      "deps": [
+        "p11"
+      ],
+      "agent": "OpenCode",
+      "rules": []
+    },
+    {
+      "id": "p13",
+      "phase": 5,
+      "label": "Installation locale/Git",
+      "start": "2026-12-07",
+      "duration": 1,
+      "deps": [
+        "p12"
+      ],
+      "agent": "OpenCode",
+      "rules": []
+    },
+    {
+      "id": "p14",
+      "phase": 6,
+      "label": "Modelisation donnees",
+      "start": "2026-12-05",
+      "duration": 2,
+      "deps": [
+        "p11"
+      ],
+      "agent": "DeepSeek",
+      "rules": []
+    },
+    {
+      "id": "p15",
+      "phase": 6,
+      "label": "Validation modele donnees",
+      "start": "2026-12-06",
+      "duration": 0,
+      "deps": [
+        "p14"
+      ],
+      "agent": "ChatGPT",
+      "rules": []
+    },
+    {
+      "id": "p16",
+      "phase": 6,
+      "label": "Architecture/contrats",
+      "start": "2026-12-08",
+      "duration": 1,
+      "deps": [
+        "p15",
+        "p13"
+      ],
+      "agent": "DeepSeek",
+      "rules": []
+    },
+    {
+      "id": "p17",
+      "phase": 6,
+      "label": "Environnement/securite base",
+      "start": "2026-12-09",
+      "duration": 1,
+      "deps": [
+        "p16"
+      ],
+      "agent": "DeepSeek",
+      "rules": []
+    },
+    {
+      "id": "p44",
+      "phase": 9,
+      "label": "Audit maquettes",
+      "start": "2026-12-05",
+      "duration": 1,
+      "deps": [
+        "p10"
+      ],
+      "agent": "Copilot",
+      "rules": []
+    },
+    {
+      "id": "p45",
+      "phase": 9,
+      "label": "Audit modele donnees",
+      "start": "2026-12-07",
+      "duration": 1,
+      "deps": [
+        "p14"
+      ],
+      "agent": "AGY",
+      "rules": []
+    },
+    {
+      "id": "ab1",
+      "phase": 7,
+      "label": "Front-end statique - structure",
+      "start": "2026-12-09",
+      "duration": 1,
+      "deps": [
+        "p16"
+      ],
+      "agent": "AGY",
+      "rules": []
+    },
+    {
+      "id": "ab2",
+      "phase": 7,
+      "label": "Front-end statique - composants",
+      "start": "2026-12-10",
+      "duration": 1,
+      "deps": [
+        "ab1"
+      ],
+      "agent": "AGY",
+      "rules": []
+    },
+    {
+      "id": "ac",
+      "phase": 7,
+      "label": "Front-end dynamique",
+      "start": "2026-12-10",
+      "duration": 2,
+      "deps": [
+        "ab1"
+      ],
+      "agent": "Copilot",
+      "rules": []
+    },
+    {
+      "id": "ad",
+      "phase": 7,
+      "label": "Creation/alimentation BD",
+      "start": "2026-12-09",
+      "duration": 1,
+      "deps": [
+        "p15",
+        "p16"
+      ],
+      "agent": "DeepSeek",
+      "rules": []
+    },
+    {
+      "id": "ae",
+      "phase": 7,
+      "label": "Back-end",
+      "start": "2026-12-10",
+      "duration": 3,
+      "deps": [
+        "ad",
+        "p16"
+      ],
+      "agent": "OpenCode",
+      "rules": []
+    },
+    {
+      "id": "p18",
+      "phase": 7,
+      "label": "Authentification/comptes",
+      "start": "2026-12-13",
+      "duration": 2,
+      "deps": [
+        "p17"
+      ],
+      "agent": "OpenCode",
+      "rules": [
+        "RM-25",
+        "RM-26",
+        "RM-27",
+        "RM-36"
+      ]
+    },
+    {
+      "id": "p19",
+      "phase": 7,
+      "label": "Catalogue/disponibilites",
+      "start": "2026-12-11",
+      "duration": 2,
+      "deps": [
+        "p17"
+      ],
+      "agent": "AGY",
+      "rules": [
+        "RM-01",
+        "RM-02",
+        "RM-03",
+        "RM-04"
+      ]
+    },
+    {
+      "id": "p20",
+      "phase": 7,
+      "label": "Panier/capacite",
+      "start": "2026-12-12",
+      "duration": 2,
+      "deps": [
+        "p17"
+      ],
+      "agent": "Copilot",
+      "rules": [
+        "RM-09",
+        "RM-10",
+        "RM-34"
+      ]
+    },
+    {
+      "id": "p21",
+      "phase": 7,
+      "label": "Creneaux/reservations",
+      "start": "2026-12-14",
+      "duration": 2,
+      "deps": [
+        "p17"
+      ],
+      "agent": "Copilot",
+      "rules": [
+        "RM-05",
+        "RM-06",
+        "RM-07",
+        "RM-08"
+      ]
+    },
+    {
+      "id": "p22",
+      "phase": 7,
+      "label": "Paiement",
+      "start": "2026-12-16",
+      "duration": 2,
+      "deps": [
+        "p17"
+      ],
+      "agent": "Copilot",
+      "rules": [
+        "RM-11",
+        "RM-12",
+        "RM-13",
+        "RM-14"
+      ]
+    },
+    {
+      "id": "p23",
+      "phase": 7,
+      "label": "Statuts/KDS",
+      "start": "2026-12-10",
+      "duration": 2,
+      "deps": [
+        "p17"
+      ],
+      "agent": "DeepSeek",
+      "rules": [
+        "RM-15",
+        "RM-16"
+      ]
+    },
+    {
+      "id": "p24",
+      "phase": 7,
+      "label": "Retrait",
+      "start": "2026-12-15",
+      "duration": 1,
+      "deps": [
+        "p17"
+      ],
+      "agent": "OpenCode",
+      "rules": [
+        "RM-17",
+        "RM-33"
+      ]
+    },
+    {
+      "id": "p25a",
+      "phase": 7,
+      "label": "Annulations",
+      "start": "2026-12-16",
+      "duration": 1,
+      "deps": [
+        "p17"
+      ],
+      "agent": "OpenCode",
+      "rules": [
+        "RM-18"
+      ]
+    },
+    {
+      "id": "p25b",
+      "phase": 7,
+      "label": "Remboursements",
+      "start": "2026-12-12",
+      "duration": 2,
+      "deps": [
+        "p17"
+      ],
+      "agent": "DeepSeek",
+      "rules": [
+        "RM-19",
+        "RM-23",
+        "RM-24"
+      ]
+    },
+    {
+      "id": "p25c",
+      "phase": 7,
+      "label": "Anti-gaspillage",
+      "start": "2026-12-14",
+      "duration": 1,
+      "deps": [
+        "p17"
+      ],
+      "agent": "DeepSeek",
+      "rules": [
+        "RM-20",
+        "RM-21",
+        "RM-22",
+        "RM-35"
+      ]
+    },
+    {
+      "id": "p26a",
+      "phase": 7,
+      "label": "Tableau de bord admin",
+      "start": "2026-12-13",
+      "duration": 2,
+      "deps": [
+        "p17"
+      ],
+      "agent": "AGY",
+      "rules": [
+        "RM-29"
+      ]
+    },
+    {
+      "id": "p26b",
+      "phase": 7,
+      "label": "Gestion employes/clients",
+      "start": "2026-12-15",
+      "duration": 2,
+      "deps": [
+        "p17"
+      ],
+      "agent": "AGY",
+      "rules": [
+        "RM-30",
+        "RM-31"
+      ]
+    },
+    {
+      "id": "p26c",
+      "phase": 7,
+      "label": "Horaires et fermetures",
+      "start": "2026-12-15",
+      "duration": 1,
+      "deps": [
+        "p17"
+      ],
+      "agent": "DeepSeek",
+      "rules": [
+        "RM-32"
+      ]
+    },
+    {
+      "id": "p27",
+      "phase": 7,
+      "label": "Notifications",
+      "start": "2026-12-17",
+      "duration": 1,
+      "deps": [
+        "p17"
+      ],
+      "agent": "OpenCode",
+      "rules": [
+        "RM-28"
+      ]
+    },
+    {
+      "id": "p27b",
+      "phase": 8,
+      "label": "Integration FE/BE",
+      "start": "2026-12-18",
+      "duration": 1,
+      "deps": [
+        "p24",
+        "p25a",
+        "p25b",
+        "p25c",
+        "p26a",
+        "p26b",
+        "p26c",
+        "p27",
+        "ab2",
+        "ac",
+        "ae"
+      ],
+      "agent": "OpenCode",
+      "rules": []
+    },
+    {
+      "id": "p28",
+      "phase": 9,
+      "label": "Tests unitaires/integration",
+      "start": "2026-12-19",
+      "duration": 2,
+      "deps": [
+        "p18",
+        "p19",
+        "p20",
+        "p21",
+        "p22",
+        "p23",
+        "p24",
+        "p25a",
+        "p25b",
+        "p25c",
+        "p26a",
+        "p26b",
+        "p26c",
+        "p27",
+        "ab2",
+        "ac",
+        "ae",
+        "p27b"
+      ],
+      "agent": "Copilot",
+      "rules": []
+    },
+    {
+      "id": "p29",
+      "phase": 9,
+      "label": "Tests concurrence",
+      "start": "2026-12-19",
+      "duration": 2,
+      "deps": [
+        "p22",
+        "p27b"
+      ],
+      "agent": "DeepSeek",
+      "rules": []
+    },
+    {
+      "id": "p30",
+      "phase": 9,
+      "label": "Tests securite",
+      "start": "2026-12-21",
+      "duration": 1,
+      "deps": [
+        "p28"
+      ],
+      "agent": "OpenCode",
+      "rules": []
+    },
+    {
+      "id": "p31",
+      "phase": 9,
+      "label": "Tests accessibilite",
+      "start": "2026-12-21",
+      "duration": 1,
+      "deps": [
+        "p10",
+        "p28"
+      ],
+      "agent": "AGY",
+      "rules": []
+    },
+    {
+      "id": "p46",
+      "phase": 9,
+      "label": "Audit securite",
+      "start": "2026-12-22",
+      "duration": 1,
+      "deps": [
+        "p30"
+      ],
+      "agent": "AGY",
+      "rules": []
+    },
+    {
+      "id": "p32",
+      "phase": 10,
+      "label": "Correction/retest",
+      "start": "2026-12-22",
+      "duration": 1,
+      "deps": [
+        "p29",
+        "p30",
+        "p31"
+      ],
+      "agent": "OpenCode",
+      "rules": []
+    },
+    {
+      "id": "p33",
+      "phase": 10,
+      "label": "Procedure deploiement",
+      "start": "2026-12-23",
+      "duration": 1,
+      "deps": [
+        "p32"
+      ],
+      "agent": "OpenCode",
+      "rules": []
+    },
+    {
+      "id": "p34",
+      "phase": 10,
+      "label": "Deploiement env test",
+      "start": "2026-12-24",
+      "duration": 1,
+      "deps": [
+        "p33"
+      ],
+      "agent": "OpenCode",
+      "rules": []
+    },
+    {
+      "id": "p35",
+      "phase": 10,
+      "label": "Sauvegarde/restauration/smoke",
+      "start": "2026-12-26",
+      "duration": 1,
+      "deps": [
+        "p34"
+      ],
+      "agent": "OpenCode",
+      "rules": []
+    },
+    {
+      "id": "p47",
+      "phase": 10,
+      "label": "Audit deploiement",
+      "start": "2026-12-26",
+      "duration": 1,
+      "deps": [
+        "p34"
+      ],
+      "agent": "DeepSeek",
+      "rules": []
+    },
+    {
+      "id": "p36",
+      "phase": 11,
+      "label": "Documentation technique/dictionnaire",
+      "start": "2026-12-07",
+      "duration": 2,
+      "deps": [
+        "p15"
+      ],
+      "agent": "Copilot",
+      "rules": []
+    },
+    {
+      "id": "p37",
+      "phase": 11,
+      "label": "Journal/decisions/rapports",
+      "start": "2026-11-30",
+      "duration": 27,
+      "deps": [
+        "p01"
+      ],
+      "agent": "Copilot",
+      "rules": []
+    },
+    {
+      "id": "p38",
+      "phase": 11,
+      "label": "Guide utilisateur/admin",
+      "start": "2026-12-17",
+      "duration": 2,
+      "deps": [
+        "p23",
+        "p25c",
+        "p26b"
+      ],
+      "agent": "DeepSeek",
+      "rules": []
+    },
+    {
+      "id": "p43",
+      "phase": 11,
+      "label": "Apprentissage quotidien/jury",
+      "start": "2026-11-30",
+      "duration": 27,
+      "deps": [
+        "p01"
+      ],
+      "agent": "Chef",
+      "rules": []
+    },
+    {
+      "id": "p39",
+      "phase": 12,
+      "label": "Dossier progressif",
+      "start": "2026-12-23",
+      "duration": 2,
+      "deps": [
+        "p32",
+        "p38"
+      ],
+      "agent": "Copilot",
+      "rules": []
+    },
+    {
+      "id": "p40",
+      "phase": 12,
+      "label": "Support presentation",
+      "start": "2026-12-26",
+      "duration": 2,
+      "deps": [
+        "p39"
+      ],
+      "agent": "Chef",
+      "rules": []
+    },
+    {
+      "id": "p41",
+      "phase": 12,
+      "label": "Repetition oral",
+      "start": "2026-12-28",
+      "duration": 1,
+      "deps": [
+        "p40"
+      ],
+      "agent": "Chef",
+      "rules": []
+    },
+    {
+      "id": "p42",
+      "phase": 12,
+      "label": "Revue finale",
+      "start": "2026-12-28",
+      "duration": 0,
+      "deps": [
+        "p39",
+        "p40",
+        "p41"
+      ],
+      "agent": "ChatGPT",
+      "rules": []
+    }
+  ],
+  "roles": {
+    "AGY": "Conception UI et front-end statique",
+    "OpenCode": "Developpement back-end et composants metier",
+    "DeepSeek": "Architecture, base de donnees et back-end",
+    "Copilot": "Front-end dynamique et tests",
+    "HY4": "Direction artistique et controles visuels",
+    "ChatGPT": "Pilotage, pedagogie et validation",
+    "Chef": "Decisions, apprentissage et validation finale"
+  }
+}

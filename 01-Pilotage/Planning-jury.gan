@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="Food sur commande - Planning jury" company="" webLink="" view-date="2026-11-29" view-index="0" gantt-divider-location="520" resource-divider-location="300" version="3.3.3309" locale="fr">
+  <description>PLANNING-02 jury - 29/11 au 28/12/2026 - 25/12 reserve</description>
+  <view zooming-state="default:6" id="gantt-chart"/>
+  <view id="resource-table"/>
+  <calendars><day-types><day-type id="0"/><day-type id="1"/></day-types>
+    <calendar id="1" name="default">
+      <default-week sun="0" mon="0" tue="0" wed="0" thu="0" fri="0" sat="0"/>
+      <only-show-weekends value="false"/><overriden-day-types/>
+      <days><day date="2026-12-25" type="holiday"/></days>
+    </calendar></calendars>
+  <tasks empty-milestones="true">
+    <task id="1" uid="8999077545e24d5597493aa4bea8e411" name="Corrections METIER-02" color="#99ccff" meeting="false" start="2026-11-29" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="2" type="2" difference="0" hardness="Strong"/><depend id="52" type="2" difference="0" hardness="Strong"/><depend id="54" type="2" difference="0" hardness="Strong"/></task>
+    <task id="2" uid="dd4bd7b28d634dd4a8093fb6acf012d4" name="Audit METIER-02 DeepSeek" color="#99ccff" meeting="false" start="2026-11-30" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="3" type="2" difference="0" hardness="Strong"/></task>
+    <task id="3" uid="43761f3dbc4a45448dd67e359e8eb9fc" name="Validation METIER-02" color="#99ccff" meeting="false" start="2026-12-01" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="4" uid="149e2da72add4af6a1fa9588be506bf7" name="Validation zoning V2" color="#99ccff" meeting="false" start="2026-11-29" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="5" type="2" difference="0" hardness="Strong"/><depend id="6" type="2" difference="0" hardness="Strong"/></task>
+    <task id="5" uid="d20e9502ba924e18bcd6c825f188818b" name="Cadrage adaptations V2" color="#99ccff" meeting="false" start="2026-11-30" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="6" uid="244bc7ca77bf4304ad5f8511e25d389c" name="Inventaire 42 ecrans" color="#99ccff" meeting="false" start="2026-11-30" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="7" type="2" difference="0" hardness="Strong"/></task>
+    <task id="7" uid="b835a1d282204cf6bea04ce77d1c7786" name="Design System - fondations" color="#99ccff" meeting="false" start="2026-12-01" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="8" type="2" difference="0" hardness="Strong"/><depend id="10" type="2" difference="0" hardness="Strong"/></task>
+    <task id="8" uid="4b865896e751420e9abd439d06944f9d" name="Design System - composants" color="#99ccff" meeting="false" start="2026-12-02" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="9" type="2" difference="0" hardness="Strong"/></task>
+    <task id="9" uid="16c419a2c95c4badb0f213e00fbdd4eb" name="Verification polices/inventaire" color="#99ccff" meeting="false" start="2026-12-03" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="10" uid="5d87f632b74e4aa9a7d6e24b0973544e" name="42 ecrans responsive" color="#99ccff" meeting="false" start="2026-12-02" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="11" type="2" difference="0" hardness="Strong"/></task>
+    <task id="11" uid="12d099e3acc04303ae38b4bf61a22e96" name="Prototype et accessibilite" color="#99ccff" meeting="false" start="2026-12-04" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="12" type="2" difference="0" hardness="Strong"/><depend id="19" type="2" difference="0" hardness="Strong"/><depend id="44" type="2" difference="0" hardness="Strong"/></task>
+    <task id="12" uid="94c5f75b18d7451f924ffb6b8141ab7c" name="Validation maquettes" color="#99ccff" meeting="true" start="2026-12-04" duration="0" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="13" type="2" difference="0" hardness="Strong"/><depend id="15" type="2" difference="0" hardness="Strong"/></task>
+    <task id="13" uid="a14e9e6509d546248348700c8bd61b0c" name="Choix technologies" color="#99ccff" meeting="false" start="2026-12-05" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="14" type="2" difference="0" hardness="Strong"/></task>
+    <task id="14" uid="75a7d796f51e44ce95a556f49889d942" name="Installation locale/Git" color="#99ccff" meeting="false" start="2026-12-07" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="17" type="2" difference="0" hardness="Strong"/></task>
+    <task id="15" uid="29262b11b1ae461892a5190756d1e2f4" name="Modelisation donnees" color="#99ccff" meeting="false" start="2026-12-05" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="16" type="2" difference="0" hardness="Strong"/><depend id="20" type="2" difference="0" hardness="Strong"/></task>
+    <task id="16" uid="4142dd42f3754adbb7aa8205ea8b1ef8" name="Validation modele donnees" color="#99ccff" meeting="true" start="2026-12-06" duration="0" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="17" type="2" difference="0" hardness="Strong"/><depend id="24" type="2" difference="0" hardness="Strong"/><depend id="51" type="2" difference="0" hardness="Strong"/></task>
+    <task id="17" uid="19a654785ca74785b701ef59de25da9d" name="Architecture/contrats" color="#99ccff" meeting="false" start="2026-12-08" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="18" type="2" difference="0" hardness="Strong"/><depend id="21" type="2" difference="0" hardness="Strong"/><depend id="24" type="2" difference="0" hardness="Strong"/><depend id="25" type="2" difference="0" hardness="Strong"/></task>
+    <task id="18" uid="77a6cc4b685e406ebac825f7962ec852" name="Environnement/securite base" color="#99ccff" meeting="false" start="2026-12-09" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="26" type="2" difference="0" hardness="Strong"/><depend id="27" type="2" difference="0" hardness="Strong"/><depend id="28" type="2" difference="0" hardness="Strong"/><depend id="29" type="2" difference="0" hardness="Strong"/><depend id="30" type="2" difference="0" hardness="Strong"/><depend id="31" type="2" difference="0" hardness="Strong"/><depend id="32" type="2" difference="0" hardness="Strong"/><depend id="33" type="2" difference="0" hardness="Strong"/><depend id="34" type="2" difference="0" hardness="Strong"/><depend id="35" type="2" difference="0" hardness="Strong"/><depend id="36" type="2" difference="0" hardness="Strong"/><depend id="37" type="2" difference="0" hardness="Strong"/><depend id="38" type="2" difference="0" hardness="Strong"/><depend id="39" type="2" difference="0" hardness="Strong"/></task>
+    <task id="19" uid="87d32f5a9faa4e9a82959cdcb26916ae" name="Audit maquettes" color="#99ccff" meeting="false" start="2026-12-05" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="20" uid="80e8feb0319347a7954d8fa697eb7adf" name="Audit modele donnees" color="#99ccff" meeting="false" start="2026-12-07" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="21" uid="130c682ee9dc474cb6f07336ff89ccf5" name="Front-end statique - structure" color="#99ccff" meeting="false" start="2026-12-09" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="22" type="2" difference="0" hardness="Strong"/><depend id="23" type="2" difference="0" hardness="Strong"/></task>
+    <task id="22" uid="c221072a38f444a392d43e74d010d779" name="Front-end statique - composants" color="#99ccff" meeting="false" start="2026-12-10" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="23" uid="a36044bc7da840e995992253bc180b66" name="Front-end dynamique" color="#99ccff" meeting="false" start="2026-12-10" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="24" uid="f020df0faee4450e94b232773f60711b" name="Creation/alimentation BD" color="#99ccff" meeting="false" start="2026-12-09" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="25" type="2" difference="0" hardness="Strong"/></task>
+    <task id="25" uid="563b5d82e338429a9099377147696318" name="Back-end" color="#99ccff" meeting="false" start="2026-12-10" duration="3" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="26" uid="8a3340ede6784b45a5111a5d20c01482" name="Authentification/comptes" color="#99ccff" meeting="false" start="2026-12-13" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="27" uid="61bbbf1197524963b1a3fecfcec4789d" name="Catalogue/disponibilites" color="#99ccff" meeting="false" start="2026-12-11" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="28" uid="02183e009b61445e98dba94dd6904afb" name="Panier/capacite" color="#99ccff" meeting="false" start="2026-12-12" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="29" uid="7ce5efd1990641dfbadf6392bf685916" name="Creneaux/reservations" color="#99ccff" meeting="false" start="2026-12-14" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="30" uid="1bf3cd30a540436aa7352bae3068a336" name="Paiement" color="#99ccff" meeting="false" start="2026-12-16" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="41" type="2" difference="0" hardness="Strong"/><depend id="42" type="2" difference="0" hardness="Strong"/></task>
+    <task id="31" uid="0abc208325794e75951f5e1e8baa3249" name="Statuts/KDS" color="#99ccff" meeting="false" start="2026-12-10" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="41" type="2" difference="0" hardness="Strong"/><depend id="53" type="2" difference="0" hardness="Strong"/></task>
+    <task id="32" uid="2835f618c7174e6a8724cf13ae9db919" name="Retrait" color="#99ccff" meeting="false" start="2026-12-15" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="33" uid="921cdad033ff4024aa23ef8e40c2417d" name="Annulations" color="#99ccff" meeting="false" start="2026-12-16" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="34" uid="59f187da8a0447adb8947fc88b2a7dcc" name="Remboursements" color="#99ccff" meeting="false" start="2026-12-12" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="35" uid="c9b251fb06174c4f84cebacc053d6b2f" name="Anti-gaspillage" color="#99ccff" meeting="false" start="2026-12-14" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/><depend id="53" type="2" difference="0" hardness="Strong"/></task>
+    <task id="36" uid="235bc7370aba4cffb44f7e963b59ea3c" name="Tableau de bord admin" color="#99ccff" meeting="false" start="2026-12-13" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="37" uid="c486742d2b0a4c55997239d2c1eb6beb" name="Gestion employes/clients" color="#99ccff" meeting="false" start="2026-12-15" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/><depend id="53" type="2" difference="0" hardness="Strong"/></task>
+    <task id="38" uid="990b2e378182487da887f5056315407d" name="Horaires et fermetures" color="#99ccff" meeting="false" start="2026-12-15" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="39" uid="d80098710e1e4495bb8fec5166271601" name="Notifications" color="#99ccff" meeting="false" start="2026-12-17" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="40" type="2" difference="0" hardness="Strong"/><depend id="41" type="2" difference="0" hardness="Strong"/></task>
+    <task id="40" uid="3310de34cf5e42a8bcf7c7852fab00e1" name="Integration FE/BE" color="#99ccff" meeting="false" start="2026-12-18" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="41" type="2" difference="0" hardness="Strong"/><depend id="42" type="2" difference="0" hardness="Strong"/></task>
+    <task id="41" uid="e9cb4770c6ed44d99b31a7502bc7a197" name="Tests unitaires/integration" color="#99ccff" meeting="false" start="2026-12-19" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="43" type="2" difference="0" hardness="Strong"/><depend id="44" type="2" difference="0" hardness="Strong"/></task>
+    <task id="42" uid="3f3b24ff7b1844e2822784977fcec48f" name="Tests concurrence" color="#99ccff" meeting="false" start="2026-12-19" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="46" type="2" difference="0" hardness="Strong"/></task>
+    <task id="43" uid="d34435b6035e499f87fbee1e242bbd01" name="Tests securite" color="#99ccff" meeting="false" start="2026-12-21" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="45" type="2" difference="0" hardness="Strong"/><depend id="46" type="2" difference="0" hardness="Strong"/></task>
+    <task id="44" uid="5d07152509fa46d8a659172870cb9548" name="Tests accessibilite" color="#99ccff" meeting="false" start="2026-12-21" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="46" type="2" difference="0" hardness="Strong"/></task>
+    <task id="45" uid="168517b4cf884db2ad62845b822c9a04" name="Audit securite" color="#99ccff" meeting="false" start="2026-12-22" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="46" uid="dfa1e0f63e1c4b16ad5eb0c9e5204e7c" name="Correction/retest" color="#99ccff" meeting="false" start="2026-12-22" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="47" type="2" difference="0" hardness="Strong"/><depend id="55" type="2" difference="0" hardness="Strong"/></task>
+    <task id="47" uid="76b75082d61b482d9bf4b9310a1949e5" name="Procedure deploiement" color="#99ccff" meeting="false" start="2026-12-23" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="48" type="2" difference="0" hardness="Strong"/></task>
+    <task id="48" uid="1db3c47a11a74c789de451c473f3ce8f" name="Deploiement env test" color="#99ccff" meeting="false" start="2026-12-24" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="49" type="2" difference="0" hardness="Strong"/><depend id="50" type="2" difference="0" hardness="Strong"/></task>
+    <task id="49" uid="2d687800354a437da889cbfadb388230" name="Sauvegarde/restauration/smoke" color="#99ccff" meeting="false" start="2026-12-26" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="50" uid="8330d19848f647e89c3d5d7dfb00e07f" name="Audit deploiement" color="#99ccff" meeting="false" start="2026-12-26" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="51" uid="a9c2fa2fda304425941cf53d3040d598" name="Documentation technique/dictionnaire" color="#99ccff" meeting="false" start="2026-12-07" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="52" uid="9058117ac2c84f179beafb37ce7bf8a5" name="Journal/decisions/rapports" color="#99ccff" meeting="false" start="2026-11-30" duration="27" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="53" uid="29d0703c3504400e99783b6de0df5392" name="Guide utilisateur/admin" color="#99ccff" meeting="false" start="2026-12-17" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="55" type="2" difference="0" hardness="Strong"/></task>
+    <task id="54" uid="e19a302d1ab1424583c4041017d67667" name="Apprentissage quotidien/jury" color="#99ccff" meeting="false" start="2026-11-30" duration="27" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+    <task id="55" uid="efcf086982eb460682bd75e2d36dbec5" name="Dossier progressif" color="#99ccff" meeting="false" start="2026-12-23" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="56" type="2" difference="0" hardness="Strong"/><depend id="58" type="2" difference="0" hardness="Strong"/></task>
+    <task id="56" uid="ac7ed30cc1c0483c983a4e4cb8d6c0b3" name="Support presentation" color="#99ccff" meeting="false" start="2026-12-26" duration="2" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="57" type="2" difference="0" hardness="Strong"/><depend id="58" type="2" difference="0" hardness="Strong"/></task>
+    <task id="57" uid="347650dbe1554f90ba111507769ba6d9" name="Repetition oral" color="#99ccff" meeting="false" start="2026-12-28" duration="1" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"><depend id="58" type="2" difference="0" hardness="Strong"/></task>
+    <task id="58" uid="4d4cd7f365ec402dbcc44fe06556772b" name="Revue finale" color="#99ccff" meeting="true" start="2026-12-28" duration="0" complete="0" fixed-start="true" expand="true" cost-manual-value="0" cost-calculated="false"></task>
+  </tasks>
+  <resources>
+    <resource id="1" name="Conception UI et front-end statique" function="Default:1" contacts="" phone=""/>
+    <resource id="2" name="Developpement back-end et composants metier" function="Default:1" contacts="" phone=""/>
+    <resource id="3" name="Architecture, base de donnees et back-end" function="Default:1" contacts="" phone=""/>
+    <resource id="4" name="Front-end dynamique et tests" function="Default:1" contacts="" phone=""/>
+    <resource id="5" name="Direction artistique et controles visuels" function="Default:1" contacts="" phone=""/>
+    <resource id="6" name="Pilotage, pedagogie et validation" function="Default:1" contacts="" phone=""/>
+    <resource id="7" name="Decisions, apprentissage et validation finale" function="Default:1" contacts="" phone=""/>
+  </resources>
+  <allocations>
+    <allocation task-id="1" resource-id="7" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="2" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="3" resource-id="6" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="4" resource-id="7" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="5" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="6" resource-id="7" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="7" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="8" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="9" resource-id="5" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="10" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="11" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="12" resource-id="6" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="13" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="14" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="15" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="16" resource-id="6" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="17" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="18" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="19" resource-id="4" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="20" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="21" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="22" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="23" resource-id="4" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="24" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="25" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="26" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="27" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="28" resource-id="4" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="29" resource-id="4" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="30" resource-id="4" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="31" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="32" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="33" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="34" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="35" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="36" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="37" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="38" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="39" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="40" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="41" resource-id="4" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="42" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="43" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="44" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="45" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="46" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="47" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="48" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="49" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="50" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="51" resource-id="4" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="52" resource-id="4" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="53" resource-id="3" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="54" resource-id="7" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="55" resource-id="4" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="56" resource-id="7" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="57" resource-id="7" function="Default:1" responsible="true" load="100.0"/>
+    <allocation task-id="58" resource-id="6" function="Default:1" responsible="true" load="100.0"/>
+  </allocations>
+  <vacations/>
+</project>

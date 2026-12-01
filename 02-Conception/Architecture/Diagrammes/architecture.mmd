@@ -1,0 +1,39 @@
+﻿flowchart LR
+    subgraph browser["Navigateur"]
+        client["React et React Router - client et administration"]
+        kds["React - KDS du personnel"]
+    end
+
+    subgraph backend["Apache - API PHP 8.4"]
+        router["Routage et contrôleurs HTTP"]
+        webhook["Événements de paiement · contrôle de signature"]
+        guard["Sessions, CSRF et permissions"]
+        services["Services métier"]
+        dataAccess["Composants d'accès aux données et PDO"]
+        email["PHPMailer"]
+    end
+
+    subgraph data["Données"]
+        maria[("MariaDB - données de référence et sessions")]
+        redis[("Redis facultatif - cache reconstituable")]
+    end
+
+    subgraph providers["Services candidats"]
+        stripe["Stripe Sandbox - paiement et remboursement simulés"]
+        brevo["Brevo Free - emails transactionnels"]
+    end
+
+    client -->|"HTTPS et JSON via Fetch"| router
+    kds -->|"HTTPS et demandes périodiques"| router
+    router --> guard
+    guard -->|"Rôles et droits vérifiés"| services
+    guard -->|"Lire ou révoquer une session"| dataAccess
+    services -->|"Lire et enregistrer les opérations"| dataAccess
+    dataAccess -->|"PDO et transactions"| maria
+    dataAccess -.->|"Cache facultatif"| redis
+    services -->|"Appels de test côté serveur"| stripe
+    stripe -->|"Événement de test signé"| webhook
+    webhook -->|"Vérification et traitement unique"| services
+    services -->|"Envoyer un email après confirmation de l'action"| email
+    email -->|"Transport SMTP prévu"| brevo
+

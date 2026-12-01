@@ -1,0 +1,20 @@
+﻿sequenceDiagram
+    participant kds as React KDS
+    participant api as API PHP
+    participant db as MariaDB
+    participant mailer as PHPMailer
+    participant client as React client
+    kds->>api: Demander les commandes utiles
+    api->>db: Vérifier la session et lire les commandes autorisées
+    db-->>api: Liste opérationnelle
+    api-->>kds: Réponse JSON
+    kds->>api: Passer une commande à Prête
+    api->>db: Vérifier accès et enregistrer statut et notification
+    db-->>api: Transaction confirmée
+    api-->>kds: Nouveau statut
+    api->>mailer: Préparer l'email commande prête
+    client->>api: Demander l'état et les notifications de sa commande
+    api->>db: Vérifier la session et lire les données du client
+    db-->>api: Statut et notification interne
+    api-->>client: Afficher la commande prête
+
